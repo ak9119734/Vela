@@ -1,0 +1,6 @@
+{
+  "name": "Vela Workspace Onboarding",
+  "description": "Self-serve multi-tenant B2B workspace provisioning, RBAC access policy, bulk team invites, and go-live readiness portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
