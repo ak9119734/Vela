@@ -1,7 +1,9 @@
 import { TenantWorkspace } from '../types/onboarding';
+import adminAvatarImg from '../assets/images/avatar_workspace_admin_1796908338377.jpg';
+import securityLeadAvatarImg from '../assets/images/avatar_security_lead_1796908337454.jpg';
 
-export const ADMIN_AVATAR = '/src/assets/images/avatar_workspace_admin_1796908338377.jpg';
-export const SECURITY_LEAD_AVATAR = '/src/assets/images/avatar_security_lead_1796908337454.jpg';
+export const ADMIN_AVATAR = adminAvatarImg;
+export const SECURITY_LEAD_AVATAR = securityLeadAvatarImg;
 
 export interface WorkflowTemplate {
   id: string;

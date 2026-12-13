@@ -82,7 +82,8 @@ export const TeamRbacView: React.FC<TeamRbacViewProps> = ({
           <p className="text-xs font-medium text-[#64748B]">
             Team Directory & RBAC Enforcement <span aria-hidden="true">·</span>{' '}
             <span className="font-mono tabular-nums">{activeAdminsCount} active Admin{activeAdminsCount === 1 ? '' : 's'}</span>{' '}
-            <span aria-hidden="true">·</span> Last-Admin Lockout Protection active
+            <span aria-hidden="true">·</span> Viewing as{' '}
+            <span className="font-semibold text-[#334155]">{currentRole}</span>
           </p>
           <h1 className="mt-1 text-2xl font-semibold tracking-tight text-[#0F172A]">
             Members & role permissions
